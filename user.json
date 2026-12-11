@@ -1,0 +1,29 @@
+{
+    "message": "Login Successful",
+    "userdata": {
+        "_id": "6630e91a679ef067314c425a",
+        "firstName": "Ranjit",
+        "lastName": "Kumar",
+        "email": "admin@audiopitara.com",
+        "user_image": "https://cdn.pixabay.com/photo/2018/11/13/21/43/avatar-3814049_640.png",
+        "country": "INDIA",
+        "phoneNumber": "9876979655",
+        "password": "$2b$10$eXWT6W/jUWJC6pczaNbQr.0ACiIBJHM3ugGzBV5QrgTYQ6CpFCf/6",
+        "dateOfBirth": "30/12/2000",
+        "gender": "male",
+        "signupType": "server",
+        "MobileOtp": null,
+        "EmailOtp": "641165",
+        "categories": [],
+        "device_token": "test",
+        "jwt_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2NjMwZTkxYTY3OWVmMDY3MzE0YzQyNWEiLCJpYXQiOjE3MTQ0ODE0MzQsImV4cCI6MTcxNDQ4NTAzNH0.L7QAl_OKVBdlkuNSo0e3P338US_e5KY1dedplDQjCps",
+        "web_token": null,
+        "privacy_policy": false,
+        "receiveMarketingMessages": true,
+        "shareRegistrationData": true,
+        "is_notify": true,
+        "show_notify": true,
+        "review_notify": true,
+        "__v": 0
+    }
+}
